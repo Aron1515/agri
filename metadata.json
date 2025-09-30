@@ -1,0 +1,5 @@
+{
+  "name": "Agri-Insight AI",
+  "description": "An AI-driven precision agriculture platform that combines IoT sensor data, and machine learning to monitor crop health, soil health, and pest risks in real-time. It provides dashboards for both farmers and administrators with actionable insights.",
+  "requestFramePermissions": []
+}
